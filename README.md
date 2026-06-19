@@ -25,6 +25,7 @@ git clone https://github.com/008993368-yaz/Growth-Scout.git
 cd your-product-repo
 cp /path/to/Growth-Scout/SKILL.md .
 cp /path/to/Growth-Scout/AGENTS.md .
+cp /path/to/Growth-Scout/VERSION .
 cp -R /path/to/Growth-Scout/references .
 cp -R /path/to/Growth-Scout/templates .
 cp -R /path/to/Growth-Scout/examples .
@@ -32,23 +33,9 @@ cp -R /path/to/Growth-Scout/examples .
 
 Then prompt your agent: **Follow Growth Scout (`SKILL.md`) and recommend what to build next.**
 
-### Option B: Cursor project skill
-
-Copy the package into a Cursor skill folder in your product repo:
-
-```text
-.cursor/skills/growth-scout/
-  SKILL.md
-  references/
-  templates/
-  examples/
-```
-
-Then prompt: **Use the growth-scout skill: what should we build next?**
-
 For Claude Code, Codex, GitHub Copilot, OpenCode, Aider, and other setups, see [`integrations/README.md`](integrations/README.md).
 
-### Option C: Bootstrap install
+### Option B: Bootstrap install
 
 From the Growth Scout package root, install skill files and generate a draft product map in one step:
 
