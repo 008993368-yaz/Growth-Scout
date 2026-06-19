@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 Release tags align with `VERSION` (see [CONTRIBUTING.md](CONTRIBUTING.md)). Tag `v0.1.0` points to commit `96d4bc5` (MIT-licensed open-source release; core skill package landed in `704752f` via #1).
 
+## [0.6.1] - 2026-06-19
+
+### Changed
+
+- **README** — Install section: removed Cursor-specific Option B; manual copy (Option A) now includes `VERSION` and matches the full skill package; bootstrap install renumbered to Option B.
+
 ## [0.6.0] - 2026-06-13
 
 ### Added
@@ -104,6 +110,8 @@ Release tags align with `VERSION` (see [CONTRIBUTING.md](CONTRIBUTING.md)). Tag 
 - **Integrations** — per-agent setup notes for Cursor, Claude Code, Codex, GitHub Copilot, OpenCode, and Aider.
 - **MIT license** and open-source README (#2).
 
+[0.6.1]: https://github.com/008993368-yaz/Growth-Scout/compare/v0.6.0...v0.6.1
+[0.6.0]: https://github.com/008993368-yaz/Growth-Scout/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/008993368-yaz/Growth-Scout/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/008993368-yaz/Growth-Scout/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/008993368-yaz/Growth-Scout/compare/v0.2.0...v0.3.0
